@@ -1,5 +1,5 @@
 ## Common Modulus Attack 
----
+
 Serangan ini terjadi ketika satu pesan yang sama dienkripsi menggunakan modulus yang sama, tetapi dengan dua public exponent yang berbeda dan saling coprime. Dengan Extended Euclidean Algorithm dan identitas Bézout, attacker bisa mendapatkan plaintext tanpa perlu memfaktorkan N.
 
 source:

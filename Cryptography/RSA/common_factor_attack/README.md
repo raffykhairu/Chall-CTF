@@ -1,5 +1,5 @@
 ## Common Factor Attack
----
+
 Common Factor Attack adalah teknik untuk memecahkan kunci RSA ketika dua atau lebih modulus $(N)$ menggunakan faktor bilangan prima yang sama.
 ```math
 N_1 = p \times q_1,\quad N_2 = p \times q_2

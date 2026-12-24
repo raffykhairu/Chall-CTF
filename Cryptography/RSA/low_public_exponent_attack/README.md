@@ -1,5 +1,5 @@
 ## Low Public Exponent
----
+
 Serangan ini terjadi ketika public exponent yang dipilih terlalu kecil dan pesan $(m)$ tidak dipadding dengan benar
 ### Mekanisme Kerentanan
 Dalam enkripsi RSA standar:
