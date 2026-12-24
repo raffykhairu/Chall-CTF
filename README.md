@@ -1,4 +1,4 @@
-# CTF Challenge Collection
+# Challenge CTF
 
 Repository ini dibuat sebagai media untuk menguji pemahaman sekaligus mendokumentasikan hasil pembelajaran saya dalam bidang **Cyber Security** melalui pembuatan challenge Capture The Flag (CTF).
 
@@ -26,6 +26,6 @@ Seluruh challenge dalam repository ini dibuat untuk tujuan edukasi dan pembelaja
 
 ## Author
 
-**fyy**
+`fyy`
 
-CTF Challenge Developer | Cyber Security Enthusiast
+CTF Player | Cyber Security Enthusiast
